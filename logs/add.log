@@ -1,0 +1,206 @@
+33    execve("/usr/bin/git", ["git", "add", "file.txt"], 0xffffea351ae0 /* 8 vars */) = 0
+33    brk(NULL)                         = 0xaaaae4a5a000
+33    mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff82f0a000
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+33    fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=6524, ...}) = 0
+33    mmap(NULL, 6524, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff82f08000
+33    close(3</etc/ld.so.cache>)        = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>
+33    read(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\t\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+33    fstat(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, {st_mode=S_IFREG|0644, st_size=592328, ...}) = 0
+33    mmap(NULL, 721536, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff82e20000
+33    mmap(0xffff82e20000, 656000, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, 0) = 0xffff82e20000
+33    munmap(0xffff82ec1000, 62080)     = 0
+33    mprotect(0xffff82ea8000, 94208, PROT_NONE) = 0
+33    mmap(0xffff82ebf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, 0x8f000) = 0xffff82ebf000
+33    close(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/lib/aarch64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libz.so.1.3>
+33    read(3</usr/lib/aarch64-linux-gnu/libz.so.1.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\330\1\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+33    fstat(3</usr/lib/aarch64-linux-gnu/libz.so.1.3>, {st_mode=S_IFREG|0644, st_size=133272, ...}) = 0
+33    mmap(NULL, 262312, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff82ddf000
+33    mmap(0xffff82de0000, 196776, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libz.so.1.3>, 0) = 0xffff82de0000
+33    munmap(0xffff82ddf000, 4096)      = 0
+33    munmap(0xffff82e11000, 57512)     = 0
+33    mprotect(0xffff82dfa000, 86016, PROT_NONE) = 0
+33    mmap(0xffff82e0f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libz.so.1.3>, 0x1f000) = 0xffff82e0f000
+33    close(3</usr/lib/aarch64-linux-gnu/libz.so.1.3>) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+33    read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0"..., 832) = 832
+33    fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+33    mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffff82c12000
+33    mmap(0xffff82c20000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff82c20000
+33    munmap(0xffff82c12000, 57344)     = 0
+33    munmap(0xffff82dde000, 8080)      = 0
+33    mprotect(0xffff82dba000, 77824, PROT_NONE) = 0
+33    mmap(0xffff82dcd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xffff82dcd000
+33    mmap(0xffff82dd2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff82dd2000
+33    close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+33    mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff82f06000
+33    set_tid_address(0xffff82f060f0)   = 33
+33    set_robust_list(0xffff82f06100, 24) = 0
+33    rseq(0xffff82f06740, 0x20, 0, 0xd428bc00) = 0
+33    mprotect(0xffff82dcd000, 12288, PROT_READ) = 0
+33    mprotect(0xffff82e0f000, 4096, PROT_READ) = 0
+33    mprotect(0xffff82ebf000, 4096, PROT_READ) = 0
+33    mprotect(0xaaaadc26c000, 16384, PROT_READ) = 0
+33    mprotect(0xffff82f0f000, 8192, PROT_READ) = 0
+33    prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+33    munmap(0xffff82f08000, 6524)      = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/dev/null", O_RDWR) = 3</dev/null>
+33    close(3</dev/null>)               = 0
+33    rt_sigprocmask(SIG_UNBLOCK, [PIPE], NULL, 8) = 0
+33    rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+33    getrandom("\x7e\x9a\x4c\x46\xf7\x33\xae\xa3", 8, GRND_NONBLOCK) = 8
+33    brk(NULL)                         = 0xaaaae4a5a000
+33    brk(0xaaaae4a7b000)               = 0xaaaae4a7b000
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/usr/share/locale", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/gitconfig", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.config/git/config", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/.gitconfig>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "[user]\n\tname = Lab 1\n\temail = lab1@example.com\n", 4096) = 47
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>) = 0
+33    getcwd("/tmp/tmp.fKAgrw8Rxx/os", 129) = 23
+33    getcwd("/tmp/tmp.fKAgrw8Rxx/os", 129) = 23
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/HEAD", {st_mode=S_IFREG|0644, st_size=21, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/HEAD", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/os/.git/HEAD>
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/HEAD>, "ref: refs/heads/main\n", 255) = 21
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/HEAD>, "", 234) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/os/.git/HEAD>) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/commondir", 0xffffd190e9d8, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/objects", X_OK) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/refs", X_OK) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    geteuid()                         = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    geteuid()                         = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/commondir", 0xffffd190eac8, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/config", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/os/.git/config>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "[core]\n\trepositoryformatversion = 0\n\tfilemode = true\n\tbare = false\n\tlogallrefupd"..., 4096) = 247
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>) = 0
+33    getcwd("/tmp/tmp.fKAgrw8Rxx/os", 129) = 23
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/commondir", 0xffffd190ea48, AT_SYMLINK_NOFOLLOW) = -1 ENOENT (No such file or directory)
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp", {st_mode=S_IFDIR|S_ISVTX|0777, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx", {st_mode=S_IFDIR|0700, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/gitconfig", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.config/git/config", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/.gitconfig>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "[user]\n\tname = Lab 1\n\temail = lab1@example.com\n", 4096) = 47
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/config", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/config", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/os/.git/config>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "[core]\n\trepositoryformatversion = 0\n\tfilemode = true\n\tbare = false\n\tlogallrefupd"..., 4096) = 247
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>) = 0
+33    getcwd("/tmp/tmp.fKAgrw8Rxx/os", 129) = 23
+33    chdir("/tmp/tmp.fKAgrw8Rxx/os")   = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/gitconfig", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.config/git/config", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.gitconfig", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/.gitconfig>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "[user]\n\tname = Lab 1\n\temail = lab1@example.com\n", 4096) = 47
+33    read(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/.gitconfig>) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/config", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/config", O_RDONLY) = 3</tmp/tmp.fKAgrw8Rxx/os/.git/config>
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    fstat(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, {st_mode=S_IFREG|0644, st_size=247, ...}) = 0
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "[core]\n\trepositoryformatversion = 0\n\tfilemode = true\n\tbare = false\n\tlogallrefupd"..., 4096) = 247
+33    read(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>, "", 4096) = 0
+33    close(3</tmp/tmp.fKAgrw8Rxx/os/.git/config>) = 0
+33    readlinkat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/index", 0xaaaae4a5c350, 32) = -1 EINVAL (Invalid argument)
+33    getcwd("/tmp/tmp.fKAgrw8Rxx/os", 129) = 23
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/index.lock", O_RDWR|O_CREAT|O_EXCL|O_CLOEXEC, 0666) = 3</tmp/tmp.fKAgrw8Rxx/os/.git/index.lock>
+33    rt_sigaction(SIGINT, {sa_handler=0xaaaadc121620, sa_mask=[INT], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+33    rt_sigaction(SIGHUP, {sa_handler=0xaaaadc121620, sa_mask=[HUP], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+33    rt_sigaction(SIGTERM, {sa_handler=0xaaaadc121620, sa_mask=[TERM], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+33    rt_sigaction(SIGQUIT, {sa_handler=0xaaaadc121620, sa_mask=[QUIT], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+33    rt_sigaction(SIGPIPE, {sa_handler=0xaaaadc121620, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+33    getpid()                          = 33
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/index", O_RDONLY) = 4</tmp/tmp.fKAgrw8Rxx/os/.git/index>
+33    fstat(4</tmp/tmp.fKAgrw8Rxx/os/.git/index>, {st_mode=S_IFREG|0644, st_size=137, ...}) = 0
+33    mmap(NULL, 137, PROT_READ, MAP_PRIVATE, 4</tmp/tmp.fKAgrw8Rxx/os/.git/index>, 0) = 0xffff82f09000
+33    close(4</tmp/tmp.fKAgrw8Rxx/os/.git/index>) = 0
+33    munmap(0xffff82f09000, 137)       = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.config/git/ignore", R_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/info/exclude", R_OK) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/info/exclude", O_RDONLY) = 4</tmp/tmp.fKAgrw8Rxx/os/.git/info/exclude>
+33    fstat(4</tmp/tmp.fKAgrw8Rxx/os/.git/info/exclude>, {st_mode=S_IFREG|0644, st_size=240, ...}) = 0
+33    read(4</tmp/tmp.fKAgrw8Rxx/os/.git/info/exclude>, "# git ls-files --others --exclude-from=.git/info/exclude\n# Lines that start with"..., 240) = 240
+33    close(4</tmp/tmp.fKAgrw8Rxx/os/.git/info/exclude>) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</tmp/tmp.fKAgrw8Rxx/os>
+33    fstat(4</tmp/tmp.fKAgrw8Rxx/os>, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+33    getdents64(4</tmp/tmp.fKAgrw8Rxx/os>, 0xaaaae4a5f820 /* 4 entries */, 32768) = 104
+33    getdents64(4</tmp/tmp.fKAgrw8Rxx/os>, 0xaaaae4a5f820 /* 0 entries */, 32768) = 0
+33    close(4</tmp/tmp.fKAgrw8Rxx/os>)  = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "file.txt", {st_mode=S_IFREG|0644, st_size=33, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "file.txt", {st_mode=S_IFREG|0644, st_size=33, ...}, AT_SYMLINK_NOFOLLOW) = 0
+33    mmap(NULL, 1052672, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff82b1f000
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "file.txt", O_RDONLY) = 4</tmp/tmp.fKAgrw8Rxx/os/file.txt>
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/etc/gitattributes", O_RDONLY) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/.config/git/attributes", O_RDONLY) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".gitattributes", O_RDONLY|O_NOFOLLOW) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/info/attributes", O_RDONLY) = -1 ENOENT (No such file or directory)
+33    read(4</tmp/tmp.fKAgrw8Rxx/os/file.txt>, "this is a file\nline for the test\n", 33) = 33
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/info/alternates", O_RDONLY) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/multi-pack-index", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack>
+33    fstat(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack>, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+33    getdents64(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack>, 0xaaaae4a67a70 /* 5 entries */, 32768) = 264
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.keep", F_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.promisor", F_OK) = -1 ENOENT (No such file or directory)
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.mtimes", F_OK) = -1 ENOENT (No such file or directory)
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.pack", {st_mode=S_IFREG|0444, st_size=226, ...}, 0) = 0
+33    getdents64(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack>, 0xaaaae4a67a70 /* 0 entries */, 32768) = 0
+33    close(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack>) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.idx", O_RDONLY|O_CLOEXEC) = 5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.idx>
+33    fstat(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.idx>, {st_mode=S_IFREG|0444, st_size=1156, ...}) = 0
+33    mmap(NULL, 1156, PROT_READ, MAP_PRIVATE, 5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.idx>, 0) = 0xffff82f09000
+33    close(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/pack/pack-9d3a6414a45f3f70b2ecccd2f64fdfc5f1fc7efd.idx>) = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/0ceee63cf4bc5a6c785f4d574e4fe4a050849b", F_OK) = -1 ENOENT (No such file or directory)
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/dev/urandom", O_RDONLY) = 5</dev/urandom>
+33    read(5</dev/urandom>, "\21x\33\236\235\307iN", 8) = 8
+33    close(5</dev/urandom>)            = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/tmp_obj_trYXaL", O_RDWR|O_CREAT|O_EXCL, 0444) = -1 ENOENT (No such file or directory)
+33    mkdirat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14", 0777) = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/dev/urandom", O_RDONLY) = 5</dev/urandom>
+33    read(5</dev/urandom>, "\313\200Z;\214\243}4", 8) = 8
+33    close(5</dev/urandom>)            = 0
+33    openat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/tmp_obj_3YGDCV", O_RDWR|O_CREAT|O_EXCL, 0444) = 5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/14/tmp_obj_3YGDCV>
+33    brk(0xaaaae4aa8000)               = 0xaaaae4aa8000
+33    write(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/14/tmp_obj_3YGDCV>, "x\1K\312\311OR06f(\311\310,V\0\242D\205\264\314\234T\256\234\314\274T\205\264\374\"\205\222\214T\205\222\324\342\22.\0\26k\r\177", 47) = 47
+33    brk(0xaaaae4a98000)               = 0xaaaae4a98000
+33    brk(0xaaaae4a88000)               = 0xaaaae4a88000
+33    close(5</tmp/tmp.fKAgrw8Rxx/os/.git/objects/14/tmp_obj_3YGDCV>) = 0
+33    linkat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/tmp_obj_3YGDCV", AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/0ceee63cf4bc5a6c785f4d574e4fe4a050849b", 0) = 0
+33    unlinkat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/objects/14/tmp_obj_3YGDCV", 0) = 0
+33    close(4</tmp/tmp.fKAgrw8Rxx/os/file.txt>) = 0
+33    write(3</tmp/tmp.fKAgrw8Rxx/os/.git/index.lock>, "DIRC\0\0\0\2\0\0\0\1k.7P0\f\372\317k.7P0\f\372\317\0\20\0B\0\33\241\335\0\0\201\244\0\0\0\0\0\0\0\0\0\0\0!\24\f\356\346<\364\274Zlx_MWNO\344\240P\204\233\0\10file.t"..., 98) = 98
+33    write(3</tmp/tmp.fKAgrw8Rxx/os/.git/index.lock>, "~\207\277\201\320!h\302\331\\\315K\354\367\7\347U\321\23\304", 20) = 20
+33    close(3</tmp/tmp.fKAgrw8Rxx/os/.git/index.lock>) = 0
+33    newfstatat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/index.lock", {st_mode=S_IFREG|0644, st_size=118, ...}, 0) = 0
+33    renameat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/index.lock", AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, "/tmp/tmp.fKAgrw8Rxx/os/.git/index") = 0
+33    faccessat(AT_FDCWD</tmp/tmp.fKAgrw8Rxx/os>, ".git/hooks/post-index-change", X_OK) = -1 ENOENT (No such file or directory)
+33    fstat(1<pipe:[76461262]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+33    getpid()                          = 33
+33    exit_group(0)                     = ?
+33    +++ exited with 0 +++
